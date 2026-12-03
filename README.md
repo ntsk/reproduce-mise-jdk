@@ -33,7 +33,9 @@ Renovate proposes an update to `21.0.13+100000002.0.LTS`:
 ]
 ```
 
-mise does not know that version, so `mise install` fails on the Renovate branch:
+See [#1](https://github.com/ntsk/reproduce-mise-jdk/pull/1).
+
+mise does not know that version, so `mise install` fails on the Renovate branch ([failing run](https://github.com/ntsk/reproduce-mise-jdk/actions/runs/47062778251/job/144102119849), mise 2026.12.0), while it passes on `main`:
 
 ```
 mise ERROR Failed to install core:java@temurin-21.0.13+100000002.0.LTS:
