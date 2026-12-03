@@ -1,3 +1,6 @@
+https://github.com/renovatebot/renovate/discussions/48596
+
+
 # Renovate proposes a Temurin hotfix version that mise cannot install
 
 Minimal reproduction for the `mise` manager with `java = "temurin-..."`.
